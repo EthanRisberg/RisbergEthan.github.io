@@ -6,11 +6,35 @@
 <link rel="stylesheet" href="css/index.css">
 <title>Homepage</title>
 <link href="javascript/site.js">
+<script src="javascript/site.js" defer></script>
 </head>
 <body>
 <head>
 <h1>Index</h1>
 <h3>Ethan Risberg</h3>
+
+<div id="welcome">
+    <script>
+       const welcomeElement = document.getElementById('welcome');
+        const Hour = new Date().getHours();
+
+        let greeting;
+        if (Hour >= 4 && Hour < 12) {
+            greeting = "Good Morning!";
+        } else if (Hour >= 12 && Hour < 17) {
+            greeting = "Good Afternoon!";
+        } else {
+            greeting = "Good Evening!";
+        }
+
+        welcomeElement.textContent = greeting; 
+
+
+   
+   
+    </script>
+</div>
+
 </head>
 <main>
 <section>
